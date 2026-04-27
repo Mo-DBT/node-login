@@ -18,7 +18,7 @@
   "dependencies": {
     "@co-digital/logging": "^1.0.1",
     "aws-jwt-verify": "^4.0.1",
-    "cookie": "^0.6.0",
+    "cookie": "^1.1.1",
     "cookie-parser": "^1.4.6",
     "cookie-session": "^2.0.0"
   },
@@ -29,7 +29,7 @@
   "author": "Mouhajer",
   "license": "MIT",
   "devDependencies": {
-    "@types/cookie": "^0.6.0",
+    "@types/cookie": "^1.0.0",
     "@types/cookie-parser": "^1.4.6",
     "@types/cookie-session": "^2.0.48",
     "@types/express": "^4.17.17",
